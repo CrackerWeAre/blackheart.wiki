@@ -2,9 +2,22 @@
 
 ## 회원 가입
 * [ ] 회원 생성
+> Params
+> * uID : str
+> * uPW : str
+> * uName : str
+> * uGender : str
+> * uAddr : str
+> * uPost : int
+> * uPhone : int
+> * uBirth : date
+> * uAgree : boolean
 
 ## 로그인
 * [ ] 회원 조회 + 검증
+> Params
+> * uID : str
+> * uPW : str
 
 ## 마이 페이지
 
