@@ -23,7 +23,7 @@
 
 ## 어드민
 ### 회원 관리
-* [ ] 전체 조회
+* [x] 전체 조회
 > Params
 > * maxResult : int
 > * pages : int
