@@ -11,6 +11,7 @@
 ## 어드민
 ### 회원 관리
 * 전체 조회
+`/user/list/:page/:maxResult`
 
 
 * 필터 조회
