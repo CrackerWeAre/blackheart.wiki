@@ -1,4 +1,4 @@
-# API 정보
+# API 정보 `/user/create`
 
 ## 회원 가입
 * 회원 생성
