@@ -1,7 +1,7 @@
-# API 정보 `/user/create`
+# API 정보
 
 ## 회원 가입
-* 회원 생성
+* 회원 생성 `/user/create`
 
 ## 로그인
 * 회원 조회
