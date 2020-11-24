@@ -2,10 +2,10 @@
 
 ## 회원 가입
 * 회원 생성 `[POST] /user/create`
-> FormValue
-> * uEmail : str
-> * uPW : str
-> * uName : str
+> FormValue (* 필수파라미터)
+> * uEmail : str *
+> * uPW : str *
+> * uName : str *
 > * uGender : str
 > * uAddr : str
 > * uPost : int
