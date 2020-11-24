@@ -2,6 +2,16 @@
 
 ## 회원 가입
 * 회원 생성 `[POST] /user/create`
+> FormValue
+> * uEmail : str
+> * uPW : str
+> * uName : str
+> * uGender : str
+> * uAddr : str
+> * uPost : int
+> * uPhone : str
+> * uBirth : date
+> * uAgree : int
 
 ## 로그인
 * 회원 조회
