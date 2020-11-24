@@ -1,7 +1,7 @@
 # API 정보
 
 ## 회원 가입
-* 회원 생성 `/user/create`
+* 회원 생성 `[POST] /user/create`
 
 ## 로그인
 * 회원 조회
@@ -11,7 +11,7 @@
 ## 어드민
 ### 회원 관리
 * 전체 조회
-`/user/list/:page/:maxResult`
+`[GET] /user/list/:page/:maxResult`
 
 
 * 필터 조회
