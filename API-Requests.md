@@ -9,7 +9,7 @@
 > * uGender : str
 > * uAddr : str
 > * uPost : int
-> * uPhone : int
+> * uPhone : str
 > * uBirth : date
 > * uAgree : int
 
