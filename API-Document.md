@@ -9,9 +9,9 @@
 > * uGender : str
 > * uAddr : str
 > * uPost : int
-> * uPhone : str
+> * uPhone : str *
 > * uBirth : date
-> * uAgree : int
+> * uAgree : int *
 
 ## 로그인
 * 회원 조회
