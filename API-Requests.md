@@ -19,6 +19,12 @@
 > * uEmail : str
 > * uPW : str
 
+* [ ] 로그아웃
+
+* [ ] 비밀번호 찾기
+> Parmas
+> * uEmail : str
+
 ## 마이 페이지
 
 ## 어드민
