@@ -1,7 +1,7 @@
 # API 요청 사항
 
 ## 회원 가입
-* [ ] 회원 생성
+* [x] 회원 생성
 > Params
 > * uEmail : str
 > * uPW : str
