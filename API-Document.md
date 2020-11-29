@@ -37,4 +37,6 @@
 
 * 회원 정보 수정
 
-* 회원 삭제
+* 회원 삭제 `[GET] /user/delete`
+> Query Parameter
+> * uID
