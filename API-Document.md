@@ -13,6 +13,10 @@
 > * uBirth : date
 > * uAgree : int *
 
+* 아이디 중복 체크 `[GET] /user/checkExist`
+> Query Parameter
+> * uEmail
+
 ## 로그인 
 * 회원 조회 `[POST] /user/login`
 > FormValue (* 필수파라미터)
@@ -23,9 +27,10 @@
 
 ## 어드민
 ### 회원 관리
-* 전체 조회
-`[GET] /user/list/:page/:maxResult`
-
+* 전체 조회 `[GET] /user/list`
+> Query Parameter
+> * page
+> * maxResult
 
 * 필터 조회
 
