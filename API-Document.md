@@ -39,7 +39,19 @@
 * 필터 조회
 
 
-* 회원 정보 수정
+* 회원 정보 수정 `[POST] /user/update`
+> FormValue (* 필수파라미터)
+> * uID : int *
+> * uEmail : str *
+> * uName : str
+> * uGender : str
+> * uAddr : str
+> * uPost : int
+> * uPhone : str
+> * uBirth : date
+> * uAgree : int
+> * uLevel : int
+
 
 * 회원 삭제 `[GET] /user/delete`
 > Query Parameter
