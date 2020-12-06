@@ -53,10 +53,10 @@
 > * uLevel : int
 
 
-* 회원 삭제 `[DELETE] /user/delete`
+* 회원 삭제 `[DELETE] /user/delete` // 여러개 삭제 할 경우 ","를 사용해서 uID 전송
 > Query Parameter
 > * uID
-> 여러개 삭제 할 경우 ","를 사용해서 uID 전송
+
 
 ## 주문 내역
 * 주문 내역 조회 `[GET] /order/list`
