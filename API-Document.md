@@ -44,3 +44,8 @@
 * 회원 삭제 `[GET] /user/delete`
 > Query Parameter
 > * uID
+
+## 주문 내역
+* 주문 내역 조회 `[GET] /order/list`
+> Query Parameter
+> * uID
