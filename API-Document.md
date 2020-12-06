@@ -32,7 +32,9 @@
 > * page
 > * maxResult
 
-* 회원 
+* 회원 1명 조회 `[GET] /user/detail`
+> Query Parameter
+> * uEmail
 
 * 필터 조회
 
