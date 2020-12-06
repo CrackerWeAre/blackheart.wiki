@@ -53,7 +53,7 @@
 > * uLevel : int
 
 
-* 회원 삭제 `[GET] /user/delete`
+* 회원 삭제 `[DELETE] /user/delete`
 > Query Parameter
 > * uID
 
