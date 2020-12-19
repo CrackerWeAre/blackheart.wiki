@@ -23,7 +23,7 @@
 > * uEmail : str *
 > * uPW : str *
 
-* 로그아웃 `[POST] /auth/logout`
+* 로그아웃 `[GET] /auth/logout`
 
 
 ## 마이 페이지
