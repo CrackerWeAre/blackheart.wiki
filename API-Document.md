@@ -66,6 +66,11 @@
 > Query Parameter
 > * uID
 
+## 상품
+* 상품 조회 `[GET] /product/get`
+> Query Parameter
+> * pID
+
 ## 유저 리뷰
 * 유저 리뷰 내역 조회 `[GET] /review/board`
 > Query Parameter
