@@ -17,11 +17,14 @@
 > Query Parameter
 > * uEmail
 
-## 로그인 
-* 회원 조회 `[POST] /user/login`
+## 로그인/로그아웃 
+* 로그인 `[POST] /auth/login`
 > FormValue (* 필수파라미터)
 > * uEmail : str *
 > * uPW : str *
+
+* 로그아웃 `[POST] /auth/logout`
+
 
 ## 마이 페이지
 
