@@ -64,6 +64,10 @@
 > * uID
 
 ## 유저 리뷰
-* 유저 리뷰 내역 조회 `[GET] /comment/list`
+* 유저 리뷰 내역 조회 `[GET] /review/board`
+> Query Parameter
+> * uID
+
+* 유저 리뷰의 리뷰? 내역 조회 `[GET] /review/comment`
 > Query Parameter
 > * uID
