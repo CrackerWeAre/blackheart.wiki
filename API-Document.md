@@ -67,9 +67,14 @@
 > * uID
 
 ## 상품
-* 상품 조회 `[GET] /product/get`
+* 특정 상품 조회 `[GET] /product/detail`
 > Query Parameter
 > * pID
+
+* 전체 상품 조회 `[GET] /product/list`
+> Query Parameter
+> * page
+> * maxResult
 
 ## 유저 리뷰
 * 유저 리뷰 내역 조회 `[GET] /review/board`
