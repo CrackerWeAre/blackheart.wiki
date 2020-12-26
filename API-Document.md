@@ -72,9 +72,16 @@
 > * pID
 
 * 전체 상품 조회 `[GET] /product/list`
-> Query Parameter
-> * page
-> * maxResult
+> Query Parameter (* 필수파라미터)
+> * page *
+> * maxResult *
+
+* 특정 카테고리 조회 `[GET] /product/cate`
+> Query Parameter (* 필수파라미터)
+> * pCategory1 *
+> * pCategory2
+> * pCategory3
+
 
 ## 유저 리뷰
 * 유저 리뷰 내역 조회 `[GET] /review/board`
