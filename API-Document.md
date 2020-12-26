@@ -66,6 +66,11 @@
 > Query Parameter
 > * uID
 
+## 카트 내역
+* 카트 내역 조회 `[GET] /cart/list`
+> Query Parameter
+> * uID
+
 ## 상품
 * 특정 상품 조회 `[GET] /product/detail`
 > Query Parameter
